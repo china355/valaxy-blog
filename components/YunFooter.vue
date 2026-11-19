@@ -87,7 +87,7 @@ const policeCode = computed(() => {
       </span>
     </div>
 
-    <div v-if="themeConfig.footer?.beian?.enable && themeConfig.footer?.beian?.icp" class="beian w-full flex justify-end" m="y-2">
+    <div v-if="themeConfig.footer?.beian?.enable && themeConfig.footer?.beian?.icp" class="beian w-full flex justify-center relative" m="y-2" style="z-index: 1000">
       <a :href="themeConfig.footer?.beian?.icpLink || 'https://beian.miit.gov.cn/'" target="_blank" rel="noopener">
         {{ themeConfig.footer?.beian?.icp }}
       </a>
