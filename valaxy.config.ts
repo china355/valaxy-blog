@@ -55,7 +55,7 @@ export default defineValaxyConfig<UserThemeConfig>({
       since: 2026,
       beian: {
         enable: true,
-        icp: '豫ICP备2026054782号-1',
+        icp: '豫ICP备2026054782号-2',
         icpLink: 'https://beian.miit.gov.cn/',
       },
     },

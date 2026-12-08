@@ -1,7 +1,7 @@
 import { defineSiteConfig } from 'valaxy'
 
 export default defineSiteConfig({
-  url: 'https://xiutu.site/',
+  url: 'https://juyg.fun/',
   lang: 'zh-CN',
   timezone: 'Asia/Shanghai',
   title: 'yang 的小站',

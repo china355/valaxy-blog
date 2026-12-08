@@ -58,7 +58,7 @@ const projects: Project[] = [
     ],
     repo: 'https://github.com/china355/valaxy-blog',
     repoLabel: 'china355/valaxy-blog',
-    demo: 'https://xiutu.site',
+    demo: 'https://juyg.fun',
     status: '已上线',
   },
 ]
